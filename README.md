@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : Ghaisan Rifqi Kamiel
-NIU : 540091
-Sesi : Jumat
-Secret String : 92aed000a9289f207b347f34970fa99d2d57ece8cdfc230e727d9dcb93e1c32f20261211025510
+Nama : Ghaisan Rifqi Kamiel  
+NIU : 540091  
+Sesi : Jumat  
+Secret String : 92aed000a9289f207b347f34970fa99d2d57ece8cdfc230e727d9dcb93e1c32f20261211025510  
 
 ## Checklist Responsi
 
